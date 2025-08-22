@@ -23,7 +23,7 @@ The model architecture diagram (cnn_architecture.png) was exported to document t
 A feature map visualization (feature_map.png) was created to illustrate intermediate representations learned by the CNN, highlighting how filters progressively detect edges, textures, and morphological patterns of galaxies.
 
 This project highlights practical applications of computer vision, CNNs, and explainable AI in astronomy, demonstrating how deep learning can effectively classify large-scale morphology datasets.
-## Quickstart
+## Run this in Terminal for your convenience
 ```bash
 pip install -r requirements.txt
 # 1) Put Galaxy Zoo images into data/raw/ (or run with synthetic samples)
@@ -41,6 +41,7 @@ python src/evaluate.py
 
 # 6) Run app
 streamlit run src/app.py
+
 # 7) If desired, run visualization, though that should automatically proceed with train_cnn.py
 python run src/visualize_cnn.py
 ```
