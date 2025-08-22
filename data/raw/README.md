@@ -1,0 +1,2 @@
+# Image import instructions
+Go to Kaggle Galaxy Zoo Competition and download two files. One will be a compressed dataset (your folder of images) labeled images_training_rev1.zip. The other will be a csv labeled training_solutions_csv. Save both in the /data/raw folder.
